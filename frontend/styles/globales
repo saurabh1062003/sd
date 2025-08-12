@@ -1,0 +1,37 @@
+/* copy of your original CSS with minor layout tweaks */
+*{margin:0;padding:0;box-sizing:border-box}
+#navbar {
+  width: 100%;
+  height: 60px;
+  background-color: blueviolet;
+  box-shadow: 0px 2px 30px black;
+  color: white;
+  display:flex;align-items:center;padding:0 20px;gap:40px;position:fixed;z-index:10;
+}
+#logo h1{margin:0;color:white;font-family:Georgia, 'Times New Roman', Times, serif}
+#search{margin-left:auto}
+#searchProduct{width:300px;padding:8px;border-radius:5px;border:none;outline:none}
+#containerBox{display:flex;flex-wrap:wrap;gap:20px;padding:30px;justify-content:center;background-color:#f2f2f2}
+main{width:220px;border:1px solid #ccc;border-radius:10px;padding:15px;text-align:center;background:white;box-shadow:0px 2px 8px rgba(0,0,0,0.1);margin-bottom:20px}
+#prodImage img{width:100%;height:150px;object-fit:cover;border-radius:8px}
+#prodName{font-weight:bold;margin:10px 0;background-color:cadetblue;padding:4px}
+#rating{margin:5px 0;font-size:14px}
+#pricebox{margin:10px 0;background-color:aquamarine;padding:6px}
+#cost{margin-left:5px;font-weight:bold;font-size:16px}
+#view{padding:6px 12px;background-color:brown;color:white;border:none;border-radius:5px;cursor:pointer;margin-top:10px}
+#cartIcon{font-size:22px;cursor:pointer;margin-left:15px;color:white}
+#cartIcon:hover{color:yellow}
+
+/* ViewMore styles */
+main#prodPage{height:500px;width:100%;background-color:#e0e0e0}
+#prodImage{width:100%;height:300px;display:flex;justify-content:center;align-items:center}
+#img img{width:300px;height:300px}
+#addToCart{width:100px;height:30px;background-color:blue;color:white;border:none;border-radius:5px}
+#buyNow{width:100px;height:30px;background-color:orangered;color:white;border:none;border-radius:5px}
+
+/* Cart */
+#container{width:800px;height:auto;background-color:rgb(49,125,192);display:flex;margin:auto;padding:10px;flex-wrap:wrap}
+#cartContent{background-color:aqua;width:300px;height:auto;padding:10px}
+img{width:150px;height:150px;object-fit:cover}
+.product-info{margin-bottom:12px}
+.total-price{padding:20px}
